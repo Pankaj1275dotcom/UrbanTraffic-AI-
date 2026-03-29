@@ -1,5 +1,5 @@
 # 🚦 Urban Traffic – AI  
-**Owner:** Pankaj Kumar Saini  
+
 
 > An AI-powered intelligent traffic management system that dynamically optimizes signal timings using real-time traffic density analysis.
 
